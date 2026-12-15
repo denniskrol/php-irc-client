@@ -54,7 +54,7 @@ final class Message
         return self::fromString("NICK $nickname");
     }
 
-    public static function user(string $username, string $realname = null): self
+    public static function user(string $username, ?string $realname = null): self
     {
         $realname = $realname ?? $username;
         return self::fromString("USER $username 0 * :$realname");
@@ -80,7 +80,7 @@ final class Message
         return self::fromString("JOIN $channelsString");
     }
 
-    public static function part($channel, string $reason = null): self
+    public static function part($channel, ?string $reason = null): self
     {
         $channels = implode(',', (array)$channel);
         if ($reason) {
@@ -106,7 +106,7 @@ final class Message
         return self::fromString("MODE $target $modestring");
     }
 
-    public static function topic(string $channel, string $topic = null)
+    public static function topic(string $channel, ?string $topic = null)
     {
         if ($topic === null) {
             return self::fromString("TOPIC $channel");
@@ -117,19 +117,19 @@ final class Message
         return self::fromString("TOPIC $channel :$topic");
     }
 
-    public static function kick(string $channel, string $nickname, string $reason = null): self
+    public static function kick(string $channel, string $nickname, ?string $reason = null): self
     {
         $reason = $reason ?? $nickname;
         return self::fromString("KICK $channel $nickname :$reason");
     }
 
-    public static function ban(string $channel, string $nick, string $reason = null): self
+    public static function ban(string $channel, string $nick, ?string $reason = null): self
     {
         $reason = $reason ?? $nick;
         return self::fromString("BAN $channel $nick :$reason");
     }
 
-    public static function quit(string $reason = null): self
+    public static function quit(?string $reason = null): self
     {
         $reason = $reason ?? '';
         return self::fromString("QUIT :$reason");
