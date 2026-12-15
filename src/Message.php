@@ -12,6 +12,7 @@ final class Message
 
     private string $command;
     private array $parameters;
+    private bool $stripControlCharacters = true;
 
     private function __construct(
         ?string $source,
@@ -207,6 +208,12 @@ final class Message
         return $this->parameters[0];
     }
 
+    public function setStripControlCharacters(bool $stripControlCharacters): self
+    {
+        $this->stripControlCharacters = $stripControlCharacters;
+        return $this;
+    }
+
     /**
      * Get the message part of a PRIVMSG
      */
@@ -214,7 +221,24 @@ final class Message
     {
         $parametersWithoutRecipient = array_slice($this->parameters, 1);
         $parametersTrimmed = array_map(fn($param) => ltrim($param, ':'), $parametersWithoutRecipient);
-        return implode(' ', $parametersTrimmed);
+        $text = implode(' ', $parametersTrimmed);
+        if ($this->stripControlCharacters) {
+            return $this->removeControlCharacters($text);
+        }
+        return $text;
+    }
+
+    private function removeControlCharacters(string $text): string
+    {
+        $controlCodes = [
+            '/\x03(?:\d{1,2}(?:,\d{1,2})?)?/', // Color code
+            '/\x02/', // Bold
+            '/\x0F/', // Escaped
+            '/\x16/', // Italic
+            '/\x1F/', // Underline
+        ];
+
+        return preg_replace($controlCodes, '', $text);
     }
 
     /**

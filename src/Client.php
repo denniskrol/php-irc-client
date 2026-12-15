@@ -44,6 +44,7 @@ final class Client
             'output_log' => true,
             'timeout'   => 30,
             'verify_peer' => true,
+            'strip_control_characters' => true,
         ];
 
         $config = array_merge($defaults, $config);
@@ -127,6 +128,8 @@ final class Client
                 $this->log("IrcException: " . $e->getMessage());
                 continue;
             }
+
+            $message->setStripControlCharacters($this->config['strip_control_characters']);
 
             foreach ($this->handlers as $handler) {
                 $handler($this, $message);

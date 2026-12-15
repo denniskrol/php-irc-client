@@ -156,6 +156,7 @@ $defaults = [
     'output_log' => true, // echo output
     'timeout'   => 30, // Connection timeout
     'verify_peer' => true, // Verify SSL certificate
+    'strip_control_characters' => true, // Strip IRC color and formatting codes from message text
 ];
 ```
 

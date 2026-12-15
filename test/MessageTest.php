@@ -49,5 +49,12 @@ class MessageTest extends TestCase
         $this->assertEquals('#php', Message::privmsg('#php', 'hello')->channel());
         $this->assertNull(Message::privmsg('botfather', 'hello')->channel());
         $this->assertNull(Message::join('#php')->channel());
+
+        $formatted = "\x02bold\x02 \x16italic\x16 \x1Funderline\x1F \x0304,02color\x0F";
+        $this->assertEquals('bold italic underline color', Message::privmsg('#php', $formatted)->getMessageParameter());
+        $this->assertEquals(
+            $formatted,
+            Message::privmsg('#php', $formatted)->setStripControlCharacters(false)->getMessageParameter()
+        );
     }
 }
