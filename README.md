@@ -12,6 +12,9 @@ Unclear if the network code is any good.
 * Update `Message::from()` regex to support nicknames with dashes
 * Make output logging optional
 * Add option to accept invalid SSL certificates
+* Add `Message::channel()`
+* Add option to strip colors from messages
+* PHP 8.5 support
 
 ## Tutorial
 
