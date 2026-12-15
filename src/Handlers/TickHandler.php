@@ -1,7 +1,9 @@
 <?php
 declare(strict_types=1);
 
-namespace Thirdplace\Irc;
+namespace Thirdplace\Irc\Handlers;
+
+use Thirdplace\Irc\Client;
 
 /**
  * Invoke function periodically

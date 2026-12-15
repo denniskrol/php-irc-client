@@ -1,7 +1,11 @@
 <?php
 declare(strict_types=1);
 
-namespace Thirdplace\Irc;
+namespace Thirdplace\Irc\Handlers;
+
+use Thirdplace\Irc\Client;
+use Thirdplace\Irc\Handler;
+use Thirdplace\Irc\Message;
 
 /**
  * Reconnects to the server in case of ERROR message

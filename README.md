@@ -136,7 +136,7 @@ echo "PRIVMSG #test3 :hello world" > /tmp/irc
 The code base is small. Start with `src/Client.php` to get a feel.
 
 The majority of the irc logic is in `Message.php`. The client is in `Client.php`.
-The `src/handlers` folder contains code to be invoked based off of passing irc messages.
+The `src/Handlers` folder contains code to be invoked based off of passing irc messages.
 
 ## Reference
 

@@ -20,10 +20,7 @@
     },
     "autoload": {
         "psr-4": {
-            "Thirdplace\\Irc\\": [
-                "src/",
-                "src/handlers/"
-            ]
+            "Thirdplace\\Irc\\": "src/"
         }
     },
     "require": {

@@ -3,6 +3,10 @@ declare(strict_types=1);
 
 namespace Thirdplace\Irc;
 
+use Thirdplace\Irc\Handlers\PingHandler;
+use Thirdplace\Irc\Handlers\ReconnectHandler;
+use Thirdplace\Irc\Handlers\TickHandler;
+
 final class Client
 {
     private array $config;
