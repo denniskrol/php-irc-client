@@ -45,5 +45,9 @@ class MessageTest extends TestCase
 
         $this->assertTrue(Message::privmsg('#php', 'hello')->isChannelMessage());
         $this->assertTrue(Message::privmsg('botfather', 'hello')->isDirectMessage());
+
+        $this->assertEquals('#php', Message::privmsg('#php', 'hello')->channel());
+        $this->assertNull(Message::privmsg('botfather', 'hello')->channel());
+        $this->assertNull(Message::join('#php')->channel());
     }
 }

@@ -197,6 +197,17 @@ final class Message
     }
 
     /**
+     * Get the channel of a channel PRIVMSG
+     */
+    public function channel(): ?string
+    {
+        if (!$this->isChannelMessage()) {
+            return null;
+        }
+        return $this->parameters[0];
+    }
+
+    /**
      * Get the message part of a PRIVMSG
      */
     public function getMessageParameter(): string
