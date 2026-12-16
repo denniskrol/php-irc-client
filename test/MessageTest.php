@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-namespace Thirdplace\Irc;
+namespace Denniskrol\Irc;
 
 use PHPUnit\Framework\TestCase;
 

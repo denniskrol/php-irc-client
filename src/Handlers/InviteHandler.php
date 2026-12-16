@@ -1,11 +1,11 @@
 <?php
 declare(strict_types=1);
 
-namespace Thirdplace\Irc\Handlers;
+namespace Denniskrol\Irc\Handlers;
 
-use Thirdplace\Irc\Client;
-use Thirdplace\Irc\Handler;
-use Thirdplace\Irc\Message;
+use Denniskrol\Irc\Client;
+use Denniskrol\Irc\Handler;
+use Denniskrol\Irc\Message;
 
 /**
  * Accept channel invites from owner

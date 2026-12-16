@@ -1,9 +1,9 @@
 <?php
 declare(strict_types=1);
 
-namespace Thirdplace\Irc\Handlers;
+namespace Denniskrol\Irc\Handlers;
 
-use Thirdplace\Irc\Client;
+use Denniskrol\Irc\Client;
 
 /**
  * Invoke function periodically

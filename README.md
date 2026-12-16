@@ -20,7 +20,7 @@ Unclear if the network code is any good.
 
 Install:
 
-    composer require thirdplace/irc:dev-main
+    composer require denniskrol/php-irc-client
 
 Examples:
 ```php
@@ -32,7 +32,7 @@ $config = [
     'nick'      => 'botson45',
     'channels'  => ['#test'],
 ];
-$client = new \Thirdplace\Irc\Client($config);
+$client = new \Denniskrol\Irc\Client($config);
 $client->start();
 ```
 
@@ -45,7 +45,7 @@ $libera = [
     'nick'      => 'botson45',
     'channels'  => ['#test'],
 ];
-$client = new \Thirdplace\Irc\Client($config);
+$client = new \Denniskrol\Irc\Client($config);
 $client->start();
 ```
 
@@ -61,7 +61,7 @@ $libera2 = [
     'password'  => 'REPLACE ME',
     'channels' => ['#test'],
 ];
-$client = new \Thirdplace\Irc\Client($config);
+$client = new \Denniskrol\Irc\Client($config);
 $client->start();
 ```
 
@@ -76,7 +76,7 @@ $twitch = [
     'token'     => 'REPLACE ME',
     'channels'  => ['#hasanbi'],
 ];
-$client = new \Thirdplace\Irc\Client($config);
+$client = new \Denniskrol\Irc\Client($config);
 $client->start();
 ```
 
@@ -124,7 +124,7 @@ $config = [
     'channels'  => ['#test3'],
     'pipe_file' => '/tmp/irc',
 ];
-$client = new \Thirdplace\Irc\Client($config);
+$client = new \Denniskrol\Irc\Client($config);
 $client->start();
 ```
 

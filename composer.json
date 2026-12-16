@@ -1,26 +1,26 @@
 {
-    "name": "thirdplace/irc",
+    "name": "denniskrol/php-irc-client",
     "description": "IRC library and client (bot)",
     "keywords": ["irc", "ircv3", "1489", "rfc1489"],
     "license": "GPL-3.0-or-later",
-    "homepage": "https://thirdplace.no",
+    "homepage": "https://github.com/denniskrol/php-irc-client",
     "authors": [
         {
             "name": "Dag",
-            "email": "me@dvikan.no",
             "homepage": "https://dvikan.no"
+        },
+        {
+            "name": "DennisKrol",
+            "homepage": "https://github.com/denniskrol"
         }
     ],
     "support": {
-        "docs": "https://thirdplace.no/irc",
-        "issues": "https://todo.sr.ht/~thirdplace/issues",
-        "email": "support@thirdplace.no",
-        "irc": "irc://irc.libera.chat/thirdplace",
-        "source": "https://git.sr.ht/~thirdplace/irc"
+        "issues": "https://github.com/denniskrol/php-irc-client/issues",
+        "source": "https://github.com/denniskrol/php-irc-client"
     },
     "autoload": {
         "psr-4": {
-            "Thirdplace\\Irc\\": "src/"
+            "Denniskrol\\Irc\\": "src/"
         }
     },
     "require": {

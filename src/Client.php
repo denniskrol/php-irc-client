@@ -1,11 +1,11 @@
 <?php
 declare(strict_types=1);
 
-namespace Thirdplace\Irc;
+namespace Denniskrol\Irc;
 
-use Thirdplace\Irc\Handlers\PingHandler;
-use Thirdplace\Irc\Handlers\ReconnectHandler;
-use Thirdplace\Irc\Handlers\TickHandler;
+use Denniskrol\Irc\Handlers\PingHandler;
+use Denniskrol\Irc\Handlers\ReconnectHandler;
+use Denniskrol\Irc\Handlers\TickHandler;
 
 final class Client
 {
